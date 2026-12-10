@@ -15,14 +15,14 @@
     "StreamPlay": {
       "integration": "monitor_only",
       "release": {
-        "bytes": 2038526,
-        "sha256": "sha256-2c9be0404fe4527a70824a17740f8a0f2b3906b74fdf759600e7475364e4ab5c",
+        "bytes": 2464984,
+        "sha256": "sha256-6b2df0ecc5152f456b0dd1552fe0af0f28b2cb86f7b1975f5d843ffd561bf3bc",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
-        "version": 692
+        "version": 745
       },
       "repository": "phisher98/cloudstream-extensions-phisher",
       "source_available": false,
-      "source_commit": "89aa8e6cbaa345fad37e05dea68e2614352389f8"
+      "source_commit": "6cf6e74a78143a7b2fbd6cab790e9c2c976dd8d0"
     }
   },
   "schema": 1
